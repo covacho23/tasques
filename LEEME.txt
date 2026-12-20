@@ -1,0 +1,25 @@
+ARCHIVOS DE LA WEB
+index.html   Estructura de la página (botones, formulario, secciones).
+styles.css   Aspecto: colores (variables de :root al principio), tamaños, modo oscuro.
+app.js       Lógica: tareas, estados, notas, importar Moodle, modo administrador.
+config.json  Datos fijos del curso: lista de UF, a qué módulo pertenece cada una, su peso,
+             si es selectiva, el peso de cada módulo y los tipos de tarea.
+tareas.json  Lista común de tareas que ven todos los compañeros.
+
+CÓMO HACER CAMBIOS SIN AYUDA
+- Cambiar colores: styles.css, bloque :root del principio (y los dos bloques de modo oscuro).
+- Añadir un tipo de tarea: config.json, lista "tipos".
+- Añadir o cambiar una UF: config.json, en "ufs" (el nombre completo) y en "meta"
+  (mod = nombre del módulo tal cual aparece en "mods", pes = peso en el módulo, sel = true/false).
+- Añadir tareas para todos: abre tu web con #admin al final de la dirección, añade o importa,
+  pulsa "Exportar tareas comunes" y sustituye tareas.json por el archivo descargado.
+  Edita las tareas en vez de borrarlas y recrearlas: así tus compañeros no pierden su avance.
+- Después de cambiar styles.css o app.js, sube el número de versión en index.html
+  (styles.css?v=1 -> ?v=2, app.js?v=1 -> ?v=2) para que los navegadores no usen la copia antigua.
+
+IMPORTANTE
+- Los archivos tienen que estar todos juntos, en la misma carpeta.
+- La web no funciona abriendo index.html con doble clic (necesita cargar los .json).
+  Para probarla en tu ordenador: abre una terminal en la carpeta y ejecuta
+  python3 -m http.server 8000 ; luego entra en http://localhost:8000
+- Los .json no admiten comentarios y son estrictos con las comas y las comillas.

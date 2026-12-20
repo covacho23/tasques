@@ -1,0 +1,204 @@
+{
+  "ufs": [
+    "1.1 Sistema de seguretat pública",
+    "1.2 Drets humans i deontologia professional",
+    "1.3 Dret constitucional i estatutari",
+    "1.4 Criminologia: policia i estructura social",
+    "1.5 Geografia de Catalunya i el mapa policial català",
+    "1.6 Història de la policia a Catalunya",
+    "2.1 Estratègies de prevenció de l’ús de la força",
+    "2.2 Procediments policials",
+    "2.3 Autoprotecció i control policial",
+    "2.4 Tir i armament",
+    "2.5 Educació física",
+    "2.6 La mediació en la gestió policial del conflicte",
+    "3.1 La regulació de la funció policial de protecció",
+    "3.2 Model policial de proximitat",
+    "3.3 Pautes operatives d'actuació",
+    "3.4 Atenció a la ciutadania a dependències policials",
+    "4.1 Normativa de trànsit i la seva aplicació",
+    "4.2 Tècniques de regulació, transports i estudi de documents",
+    "4.3 Investigació de sinistres viaris",
+    "5.1 Dret penal i processal",
+    "5.2 Investigació criminal",
+    "5.3 Cibercrim",
+    "6.1 Dret administratiu",
+    "6.2 Actuacions de policia administrativa",
+    "6.3 Medi ambient",
+    "7.1 Integració i desenvolupament de les competències policials",
+    "7.2 Comunicació policial en llengua catalana",
+    "7.3 Comunicació policial en llengua anglesa",
+    "7.4 Atenció sanitària immediata",
+    "7.5 Ciberseguretat"
+  ],
+  "meta": {
+    "1.1 Sistema de seguretat pública": {
+      "mod": "1. Policia i democràcia",
+      "pes": 0.15,
+      "sel": false
+    },
+    "1.2 Drets humans i deontologia professional": {
+      "mod": "1. Policia i democràcia",
+      "pes": 0.3,
+      "sel": true
+    },
+    "1.3 Dret constitucional i estatutari": {
+      "mod": "1. Policia i democràcia",
+      "pes": 0.15,
+      "sel": false
+    },
+    "1.4 Criminologia: policia i estructura social": {
+      "mod": "1. Policia i democràcia",
+      "pes": 0.15,
+      "sel": false
+    },
+    "1.5 Geografia de Catalunya i el mapa policial català": {
+      "mod": "1. Policia i democràcia",
+      "pes": 0.1,
+      "sel": false
+    },
+    "1.6 Història de la policia a Catalunya": {
+      "mod": "1. Policia i democràcia",
+      "pes": 0.15,
+      "sel": false
+    },
+    "2.1 Estratègies de prevenció de l’ús de la força": {
+      "mod": "2. Policia i ús progressiu de la força",
+      "pes": 0.1,
+      "sel": false
+    },
+    "2.2 Procediments policials": {
+      "mod": "2. Policia i ús progressiu de la força",
+      "pes": 0.25,
+      "sel": false
+    },
+    "2.3 Autoprotecció i control policial": {
+      "mod": "2. Policia i ús progressiu de la força",
+      "pes": 0.2,
+      "sel": false
+    },
+    "2.4 Tir i armament": {
+      "mod": "2. Policia i ús progressiu de la força",
+      "pes": 0.25,
+      "sel": true
+    },
+    "2.5 Educació física": {
+      "mod": "2. Policia i ús progressiu de la força",
+      "pes": 0.1,
+      "sel": false
+    },
+    "2.6 La mediació en la gestió policial del conflicte": {
+      "mod": "2. Policia i ús progressiu de la força",
+      "pes": 0.1,
+      "sel": false
+    },
+    "3.1 La regulació de la funció policial de protecció": {
+      "mod": "3. Policia de seguretat ciutadana",
+      "pes": 0.2,
+      "sel": false
+    },
+    "3.2 Model policial de proximitat": {
+      "mod": "3. Policia de seguretat ciutadana",
+      "pes": 0.15,
+      "sel": false
+    },
+    "3.3 Pautes operatives d'actuació": {
+      "mod": "3. Policia de seguretat ciutadana",
+      "pes": 0.4,
+      "sel": false
+    },
+    "3.4 Atenció a la ciutadania a dependències policials": {
+      "mod": "3. Policia de seguretat ciutadana",
+      "pes": 0.25,
+      "sel": false
+    },
+    "4.1 Normativa de trànsit i la seva aplicació": {
+      "mod": "4. Policia de trànsit",
+      "pes": 0.5,
+      "sel": false
+    },
+    "4.2 Tècniques de regulació, transports i estudi de documents": {
+      "mod": "4. Policia de trànsit",
+      "pes": 0.2,
+      "sel": false
+    },
+    "4.3 Investigació de sinistres viaris": {
+      "mod": "4. Policia de trànsit",
+      "pes": 0.3,
+      "sel": false
+    },
+    "5.1 Dret penal i processal": {
+      "mod": "5. Policia judicial i d’investigació",
+      "pes": 0.6,
+      "sel": false
+    },
+    "5.2 Investigació criminal": {
+      "mod": "5. Policia judicial i d’investigació",
+      "pes": 0.25,
+      "sel": false
+    },
+    "5.3 Cibercrim": {
+      "mod": "5. Policia judicial i d’investigació",
+      "pes": 0.15,
+      "sel": false
+    },
+    "6.1 Dret administratiu": {
+      "mod": "6. Policia administrativa",
+      "pes": 0.4,
+      "sel": false
+    },
+    "6.2 Actuacions de policia administrativa": {
+      "mod": "6. Policia administrativa",
+      "pes": 0.5,
+      "sel": false
+    },
+    "6.3 Medi ambient": {
+      "mod": "6. Policia administrativa",
+      "pes": 0.1,
+      "sel": false
+    },
+    "7.1 Integració i desenvolupament de les competències policials": {
+      "mod": "7. Formació transversal",
+      "pes": 0.45,
+      "sel": true
+    },
+    "7.2 Comunicació policial en llengua catalana": {
+      "mod": "7. Formació transversal",
+      "pes": 0.2,
+      "sel": false
+    },
+    "7.3 Comunicació policial en llengua anglesa": {
+      "mod": "7. Formació transversal",
+      "pes": 0.1,
+      "sel": false
+    },
+    "7.4 Atenció sanitària immediata": {
+      "mod": "7. Formació transversal",
+      "pes": 0.15,
+      "sel": false
+    },
+    "7.5 Ciberseguretat": {
+      "mod": "7. Formació transversal",
+      "pes": 0.1,
+      "sel": false
+    }
+  },
+  "mods": {
+    "1. Policia i democràcia": 0.1,
+    "2. Policia i ús progressiu de la força": 0.2,
+    "3. Policia de seguretat ciutadana": 0.2,
+    "4. Policia de trànsit": 0.1,
+    "5. Policia judicial i d’investigació": 0.1,
+    "6. Policia administrativa": 0.1,
+    "7. Formació transversal": 0.2
+  },
+  "tipos": [
+    "Activitat",
+    "Qüestionari",
+    "Examen",
+    "Casos pràctics",
+    "Vídeo",
+    "Mapa mental",
+    "Formatiu"
+  ]
+}

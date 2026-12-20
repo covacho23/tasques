@@ -1,0 +1,964 @@
+{
+ "tasks": [
+  {
+   "id": "x111",
+   "uf": "1.1 Sistema de seguretat pública",
+   "name": "Activitat 1. Cas pràctic temes 1, 2 i 3",
+   "tipo": "Casos pràctics",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "prio": "Alta",
+   "peso": 0.2
+  },
+  {
+   "id": "x112",
+   "uf": "1.1 Sistema de seguretat pública",
+   "name": "Activitat 2. Qüestionari temes 4 i 5",
+   "tipo": "Qüestionari",
+   "start": "2026-12-01",
+   "end": "2027-01-03",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x113",
+   "uf": "1.1 Sistema de seguretat pública",
+   "name": "Activitat 3. Mapa competències PG-ME",
+   "tipo": "Mapa mental",
+   "start": "2026-12-01",
+   "end": "2027-01-03",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x121",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 1. Enquesta inicial",
+   "tipo": "Activitat",
+   "start": "2026-11-02",
+   "end": "2026-11-29",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x122",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 2. Qüestionari formatiu dels temes 1 a 5",
+   "tipo": "Qüestionari",
+   "start": "2026-11-02",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x123",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 3. Cas pràctic Tema 6, integritat i no corrupció",
+   "tipo": "Casos pràctics",
+   "start": "2026-11-02",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x124",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 4. Cas pràctic Tema 7, secret professional",
+   "tipo": "Casos pràctics",
+   "start": "2026-11-02",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x125",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 5. Cas pràctic Tema 8. ús de la forma i de l'arma de foc",
+   "tipo": "Casos pràctics",
+   "start": "2026-11-02",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x126",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 6. Cas pràctic Tema 9, la detenció",
+   "tipo": "Casos pràctics",
+   "start": "2026-11-02",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x127",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 7. Cas pràctic Tema 10, la tortura",
+   "tipo": "Casos pràctics",
+   "start": "2026-11-02",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x128",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 8. Qüestionari formatiu dels temes 6 a 11",
+   "tipo": "Qüestionari",
+   "start": "2026-11-02",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x129",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 9. Qüestionari avaluable",
+   "tipo": "Qüestionari",
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x1211",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Activitat 10. Enquesta final",
+   "tipo": "Activitat",
+   "start": "2027-01-01",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x1212",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Vídeo 1 - Història dels drets humans",
+   "tipo": "Vídeo",
+   "start": "2026-01-01",
+   "end": "2027-01-19",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x1213",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Vídeo 2 - Declaració universal dels drets humans",
+   "tipo": "Vídeo",
+   "start": "2026-01-01",
+   "end": "2027-01-19",
+   "prio": "Baja",
+   "peso": 0
+  },
+   {
+   "id": "x1214",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Vídeo 3 - Fragment del film This land is mine de Jean Rénoir",
+   "tipo": "Vídeo",
+   "start": "2026-01-01",
+   "end": "2027-01-19",
+   "prio": "Baja",
+   "peso": 0
+  }, 
+  {
+   "id": "x131",
+   "uf": "1.3 Dret constitucional i estatutari",
+   "name": "Qüestionari d'estudi",
+   "tipo": "Formatiu",
+   "start": "2026-11-02",
+   "end": "2027-01-10",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x132",
+   "uf": "1.3 Dret constitucional i estatutari",
+   "name": "Qüestionari avaluatiu: temes 2, 3, 4, 5, 8 i 10",
+   "tipo": "Qüestionari",
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x141",
+   "uf": "1.4 Criminologia: policia i estructura social",
+   "name": "Qüestionari 1: Teories criminològiques",
+   "tipo": "Qüestionari",
+   "start": "2026-11-11",
+   "end": "2026-12-02",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x142",
+   "uf": "1.4 Criminologia: policia i estructura social",
+   "name": "Qüestionari 2: La relació de la policia amb persones racialitzades",
+   "tipo": "Qüestionari",
+   "start": "2026-12-03",
+   "end": "2026-12-29",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x151",
+   "uf": "1.5 Geografia de Catalunya i el mapa policial català",
+   "name": "Tasca avaluativa sobre coordenades",
+   "tipo": "Activitat",
+   "start": "2026-12-11",
+   "end": "2027-01-21",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x152",
+   "uf": "1.5 Geografia de Catalunya i el mapa policial català",
+   "name": "Tasca avaluativa mapes delinqüencials",
+   "tipo": "Activitat",
+   "start": "2026-12-11",
+   "end": "2027-01-21",
+   "prio": "Alta",
+   "peso": 0.3
+  },
+  {
+   "id": "x18",
+   "uf": "1.6 Història de la policia a Catalunya",
+   "name": "Qüestionari Tema 1",
+   "tipo": "Qüestionari",
+   "start": "2026-11-02",
+   "end": "2026-12-07",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x19",
+   "uf": "1.6 Història de la policia a Catalunya",
+   "name": "Qüestionari Tema 2",
+   "tipo": "Qüestionari",
+   "start": "2026-11-02",
+   "end": "2026-12-07",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x20",
+   "uf": "1.6 Història de la policia a Catalunya",
+   "name": "Qüestionari Tema 3",
+   "tipo": "Qüestionari",
+   "start": "2026-11-02",
+   "end": "2026-12-07",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x21",
+   "uf": "1.6 Història de la policia a Catalunya",
+   "name": "Qüestionari Tema 4",
+   "tipo": "Qüestionari",
+   "start": "2026-11-02",
+   "end": "2026-12-07",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x22",
+   "uf": "1.6 Història de la policia a Catalunya",
+   "name": "Qüestionari Tema 5",
+   "tipo": "Qüestionari",
+   "start": "2026-11-02",
+   "end": "2026-12-07",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x23",
+   "uf": "1.6 Història de la policia a Catalunya",
+   "name": "Qüestionari Final",
+   "tipo": "Qüestionari",
+   "start": "2026-12-08",
+   "end": "2026-12-09",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x24",
+   "uf": "2.1 Estratègies de prevenció de l’ús de la força",
+   "name": "Vídeo 1",
+   "tipo": "Activitat",
+   "start": "2026-11-12",
+   "end": "2026-11-22",
+   "prio": "Media",
+   "peso": 0.05
+  },
+  {
+   "id": "x25",
+   "uf": "2.1 Estratègies de prevenció de l’ús de la força",
+   "name": "Vídeo 2",
+   "tipo": "Activitat",
+   "start": "2026-11-12",
+   "end": "2026-11-22",
+   "prio": "Media",
+   "peso": 0.05
+  },
+  {
+   "id": "x26",
+   "uf": "2.1 Estratègies de prevenció de l’ús de la força",
+   "name": "Vídeo 3",
+   "tipo": "Activitat",
+   "start": "2026-11-12",
+   "end": "2026-11-22",
+   "prio": "Media",
+   "peso": 0.05
+  },
+  {
+   "id": "x27",
+   "uf": "2.1 Estratègies de prevenció de l’ús de la força",
+   "name": "Vídeo 4",
+   "tipo": "Activitat",
+   "start": "2026-11-12",
+   "end": "2026-11-22",
+   "prio": "Media",
+   "peso": 0.05
+  },
+  {
+   "id": "x221",
+   "uf": "2.2 Procediments policials",
+   "name": "Qüestionari: UD01 Autoprotecció",
+   "tipo": "Qüestionari",
+   "start": "2026-11-12",
+   "end": "2027-01-21",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x222",
+   "uf": "2.2 Procediments policials",
+   "name": "Qüestionari: UD02 Introducció als procediments bàsics",
+   "tipo": "Qüestionari",
+   "start": "2026-11-12",
+   "end": "2027-01-21",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x223",
+   "uf": "2.2 Procediments policials",
+   "name": "Qüestionari: UD03 Telecomunicacions",
+   "tipo": "Qüestionari",
+   "start": "2026-11-12",
+   "end": "2027-01-21",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x241",
+   "uf": "2.4 Tir i armament",
+   "name": "Qüestionari (Tema 1) sobre normativa de tir",
+   "tipo": "Qüestionari",
+   "start": "2026-11-30",
+   "end": "2027-01-21",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x242",
+   "uf": "2.4 Tir i armament",
+   "name": "Qüestionari (Tema 3) sobre cartutxeria",
+   "tipo": "Qüestionari",
+   "start": "2026-11-30",
+   "end": "2027-01-21",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x28",
+   "uf": "2.6 La mediació en la gestió policial del conflicte",
+   "name": "Cas pràctic",
+   "tipo": "Casos pràctics",
+   "start": "2026-11-12",
+   "end": "2026-12-16",
+   "prio": "Media",
+   "peso": 0.1
+  },
+  {
+   "id": "x29",
+   "uf": "2.6 La mediació en la gestió policial del conflicte",
+   "name": "Qüestionari 1.",
+   "tipo": "Activitat",
+   "start": "2026-11-12",
+   "end": "2026-12-16",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x30",
+   "uf": "3.1 La regulació de la funció policial de protecció",
+   "name": "Tasca 1: Documentació personal i el procés d’identificació a les persones",
+   "tipo": "Casos pràctics",
+   "start": "2026-11-23",
+   "end": "2026-12-21",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x31",
+   "uf": "3.1 La regulació de la funció policial de protecció",
+   "name": "Tasca 2: cas pràctic",
+   "tipo": "Casos pràctics",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x321",
+   "uf": "3.2 Model policial de proximitat",
+   "name": "Tasca 1. Conceptes tècnics Policia de Proximitat",
+   "tipo": "Activitat",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x322",
+   "uf": "3.2 Model policial de proximitat",
+   "name": "Tasca 2. Conèixer conceptes tècnics Policia de Proximitat",
+   "tipo": "Activitat",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x323",
+   "uf": "3.2 Model policial de proximitat",
+   "name": "Tasca 3: cas pràctic",
+   "tipo": "Casos pràctics",
+   "start": "2027-01-05",
+   "end": "2027-01-09",
+   "prio": "Alta",
+   "peso": 0.4
+  },
+  {
+   "id": "x411",
+   "uf": "4.1 Normativa de trànsit i la seva aplicació",
+   "name": "Qüestionari 1",
+   "tipo": "Qüestionari",
+   "start": "2026-12-09",
+   "end": "2026-12-31",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x412",
+   "uf": "4.1 Normativa de trànsit i la seva aplicació",
+   "name": "Tasca 1",
+   "tipo": "Activitat",
+   "start": "2026-12-09",
+   "end": "2027-01-07",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x413",
+   "uf": "4.1 Normativa de trànsit i la seva aplicació",
+   "name": "Qüestionari 2",
+   "tipo": "Qüestionari",
+   "start": "2026-12-09",
+   "end": "2027-04-13",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x414",
+   "uf": "4.1 Normativa de trànsit i la seva aplicació",
+   "name": "Tasca 2",
+   "tipo": "Activitat",
+   "start": "2026-12-17",
+   "end": "2027-04-13",
+   "prio": "Alta",
+   "peso": 0.05
+  },
+  {
+   "id": "x415",
+   "uf": "4.1 Normativa de trànsit i la seva aplicació",
+   "name": "Qüestionari 3",
+   "tipo": "Qüestionari",
+   "start": "2026-12-17",
+   "end": "2027-04-13",
+   "prio": "Baja",
+   "peso": 0
+  },
+    {
+   "id": "x414",
+   "uf": "4.1 Normativa de trànsit i la seva aplicació",
+   "name": "Tasca 3",
+   "tipo": "Activitat",
+   "start": "",
+   "end": "",
+   "prio": "Alta",
+   "peso": 0.10
+  },
+    {
+   "id": "x414",
+   "uf": "4.1 Normativa de trànsit i la seva aplicació",
+   "name": "Tasca 4",
+   "tipo": "Activitat",
+   "start": "",
+   "end": "",
+   "prio": "Alta",
+   "peso": 0.05
+  },
+  {
+   "id": "x611",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 1. El concepte d’Administració pública i el dret administratiu",
+   "tipo": "Qüestionari",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x612",
+   "uf": "6.1 Dret administratiu",
+   "name": "Tasca 1. El concepte d’Administració pública i el dret administratiu",
+   "tipo": "Activitat",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x613",
+   "uf": "6.1 Dret administratiu",
+   "name": "Tasca 2. L’activitat de les administracions públiques",
+   "tipo": "Activitat",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x614",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 2.",
+   "tipo": "Qüestionari",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x615",
+   "uf": "6.1 Dret administratiu",
+   "name": "Mapa mental tema 2.",
+   "tipo": "Mapa mental",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x616",
+   "uf": "6.1 Dret administratiu",
+   "name": "Video 1 - El principi de legalitat tema 3.",
+   "tipo": "Vídeo",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x617",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 3.",
+   "tipo": "Qüestionari",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x618",
+   "uf": "6.1 Dret administratiu",
+   "name": "Mapa mental tema 3.",
+   "tipo": "Mapa mental",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x619",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 4.",
+   "tipo": "Qüestionari",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6120",
+   "uf": "6.1 Dret administratiu",
+   "name": "Mapa mental tema 4.",
+   "tipo": "Mapa mental",
+   "start": "2026-11-13",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6121",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 5",
+   "tipo": "Qüestionari",
+   "start": "2026-12-4",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6122",
+   "uf": "6.1 Dret administratiu",
+   "name": "Vídeo 2 - L'autotutela administrativa",
+   "tipo": "Vídeo",
+   "start": "2026-12-4",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6123",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 6. L'autotutela administrativa",
+   "tipo": "Qüestionari",
+   "start": "2026-12-4",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6124",
+   "uf": "6.1 Dret administratiu",
+   "name": "Tasca 6. L'autotutela administrativa",
+   "tipo": "Casos pràctics",
+   "start": "2026-12-4",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6125",
+   "uf": "6.1 Dret administratiu",
+   "name": "Mapa mental tema 7",
+   "tipo": "Mapa mental",
+   "start": "2026-12-4",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6126",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 7",
+   "tipo": "Qüestionari",
+   "start": "2026-12-4",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6127",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari 8",
+   "tipo": "Qüestionari",
+   "start": "2026-12-4",
+   "end": "2027-01-14",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x6128",
+   "uf": "6.1 Dret administratiu",
+   "name": "Qüestionari avaluable en línia",
+   "tipo": "Qüestionari",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x6129",
+   "uf": "6.1 Dret administratiu",
+   "name": "Cas pràctic avaluable en línia",
+   "tipo": "Casos pràctics",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "prio": "Alta",
+   "peso": 0.1
+  },
+  {
+   "id": "x711",
+   "uf": "7.1 Integració i desenvolupament de les competències policials",
+   "name": "Test sobre els materials de consulta",
+   "tipo": "Qüestionari",
+   "start": "2026-11-30",
+   "end": "2026-12-20",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x712",
+   "uf": "7.1 Integració i desenvolupament de les competències policials",
+   "name": "Actuació policial i competències. Part 1",
+   "tipo": "Qüestionari",
+   "start": "2026-12-21",
+   "end": "2027-01-20",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x713",
+   "uf": "7.1 Integració i desenvolupament de les competències policials",
+   "name": "Actuació policial i competències. Part 2",
+   "tipo": "Qüestionari",
+   "start": "2026-12-21",
+   "end": "2027-01-20",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x714",
+   "uf": "7.1 Integració i desenvolupament de les competències policials",
+   "name": "Qüestionari competències clau final",
+   "tipo": "Qüestionari",
+   "start": "2027-05-24",
+   "end": "2027-05-30",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x721",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 1",
+   "tipo": "Qüestionari",
+   "start": "2026-11-16",
+   "end": "2026-12-06",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x722",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 2",
+   "tipo": "Qüestionari",
+   "start": "2026-12-07",
+   "end": "2027-01-03",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x723",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 3",
+   "tipo": "Qüestionari",
+   "start": "2026-12-07",
+   "end": "2027-01-03",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x724",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 4",
+   "tipo": "Qüestionari",
+   "start": "2026-12-07",
+   "end": "2027-01-03",
+   "prio": "Media",
+   "peso": 0
+  },
+  {
+   "id": "x725",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Tasca 2",
+   "tipo": "Activitat",
+   "start": "2027-02-01",
+   "end": "",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x726",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 5",
+   "tipo": "Qüestionari",
+   "start": "2027-03-22",
+   "end": "",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x727",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 6",
+   "tipo": "Qüestionari",
+   "start": "2027-05-03",
+   "end": "",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x727",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 7",
+   "tipo": "Qüestionari",
+   "start": "2027-05-03",
+   "end": "",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x727",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Qüestionari 8",
+   "tipo": "Qüestionari",
+   "start": "2027-05-03",
+   "end": "",
+   "prio": "Baja",
+   "peso": 0
+  },
+  {
+   "id": "x751",
+   "uf": "7.5 Ciberseguretat",
+   "name": "Tasca: cas pràctic",
+   "tipo": "Casos pràctics",
+   "start": "2026-12-10",
+   "end": "2026-12-31",
+   "prio": "Alta",
+   "peso": 0.2
+  },
+  {
+   "id": "x110",
+   "uf": "1.1 Sistema de seguretat pública",
+   "name": "Examen cas practic i test UF 1.1",
+   "tipo": "Examen",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "prio": "Alta",
+   "peso": 0.8
+  },
+  {
+   "id": "x120",
+   "uf": "1.2 Drets humans i deontologia professional",
+   "name": "Examen cas practic i test UF 1.2",
+   "tipo": "Examen",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "prio": "Alta",
+   "peso": 0.9
+  },
+  {
+   "id": "x130",
+   "uf": "1.3 Dret constitucional i estatutari",
+   "name": "Examen test i preguntes obertes UF 1.3",
+   "tipo": "Examen",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "prio": "Alta",
+   "peso": 0.9
+  },
+  {
+   "id": "x140",
+   "uf": "1.4 Criminologia: policia i estructura social",
+   "name": "Examen cas practic i test UF 1.4",
+   "tipo": "Examen",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "prio": "Alta",
+   "peso": 0.8
+  },
+  {
+   "id": "x160",
+   "uf": "1.6 Història de la policia a Catalunya",
+   "name": "Examen tipus testUF 1.6",
+   "tipo": "Examen",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "prio": "Alta",
+   "peso": 0.9
+  },
+  {
+   "id": "x210",
+   "uf": "2.1 Estratègies de prevenció de l’ús de la força",
+   "name": "Examen test",
+   "tipo": "Examen",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "prio": "Alta",
+   "peso": 0.8
+  },
+  {
+   "id": "x230",
+   "uf": "2.3 Autoprotecció i control policial",
+   "name": "Examen",
+   "tipo": "Examen",
+   "start": "",
+   "end": "",
+   "prio": "Alta",
+   "peso": 1
+  },
+  {
+   "id": "x260",
+   "uf": "2.6 La mediació en la gestió policial del conflicte",
+   "name": "Examen cas practic i preguntes curtes",
+   "tipo": "Examen",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "prio": "Alta",
+   "peso": 0.9
+  },
+  {
+   "id": "x310",
+   "uf": "3.1 La regulació de la funció policial de protecció",
+   "name": "Examen cas practic i test UF 3.1",
+   "tipo": "Examen",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "prio": "Alta",
+   "peso": 0.9
+  },
+  {
+   "id": "x320",
+   "uf": "3.2 Model policial de proximitat",
+   "name": "Examen test i preguntes obertes",
+   "tipo": "Examen",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "prio": "Alta",
+   "peso": 0.6
+  },
+  {
+   "id": "x610",
+   "uf": "6.1 Dret administratiu",
+   "name": "Examen cas practic i test UF 6.1",
+   "tipo": "Examen",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "prio": "Alta",
+   "peso": 0.8
+  },
+  {
+   "id": "x720",
+   "uf": "7.2 Comunicació policial en llengua catalana",
+   "name": "Examen",
+   "tipo": "Examen",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "prio": "Alta",
+   "peso": ""
+  }
+ ]
+}

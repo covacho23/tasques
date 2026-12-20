@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Control de tasques i exàmens del curs</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=6" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>El meu curs</h1>
+          <p class="sub" id="sum"></p>
+        </div>
+        <div class="acts">
+          <button class="pri" data-act="new">Nova tasca</button
+          ><button data-act="imp">Importa de Moodle</button
+          ><button data-act="exp" id="bExp">Exporta CSV</button
+          ><button class="pri" data-act="shexp" id="bShare" hidden>
+            Exporta les tasques comunes
+          </button>
+        </div>
+      </header>
+      <p class="note" id="adm" hidden>
+        Mode administrador: el que afegeixis o canviïs aquí forma la llista
+        comuna. Quan acabis, prem «Exporta les tasques comunes» i substitueix el
+        fitxer tareas.json de la teva carpeta pel nou.
+      </p>
+      <div class="tabs" id="tabs"></div>
+      <section id="ex"></section>
+      <div class="flt" id="flt"></div>
+      <section id="list"></section>
+      <section id="notas" hidden></section>
+      <section class="bk">
+        <h2>Còpia de seguretat</h2>
+        <p class="note">
+          Les teves dades es guarden només en aquest dispositiu. Per passar-les
+          a un altre, o per no perdre-les, exporta una còpia i importa-la on
+          vulguis.
+        </p>
+        <div class="acts">
+          <button data-act="bkx">Exporta la còpia</button>
+          <button data-act="bki">Importa una còpia</button>
+        </div>
+      </section>
+    </main>
+    <input type="file" id="fileBk" accept=".json,application/json" hidden />
+    <input type="file" id="file" accept=".ics,text/calendar" hidden />
+    <dialog id="dlg">
+      <h3 id="dt"></h3>
+      <form id="f" class="f" onsubmit="return false;">
+        <label class="w">Tasca<input name="name" required /></label>
+        <label class="w"
+          >Unitat formativa<select name="uf" id="ufSel"></select
+        ></label>
+        <label>Tipus<select name="tipo" id="tipoSel"></select></label>
+        <label
+          >Prioritat<select name="prio">
+            <option value="Alta">Alta</option>
+            <option value="Media">Mitjana</option>
+            <option value="Baja">Baixa</option>
+          </select></label
+        >
+        <label>Inici<input type="date" name="start" /></label
+        ><label>Fi o data de l'examen<input type="date" name="end" /></label>
+        <label
+          >Situació<select name="estado">
+            <option value="Pendiente">Per fer</option>
+            <option value="Finalizada">Finalitzada</option>
+          </select></label
+        >
+        <label
+          >Nota (0 a 10)<input
+            type="number"
+            name="nota"
+            min="0"
+            max="10"
+            step="0.1"
+        /></label>
+        <label
+          >Pes a la UF (%)<input
+            type="number"
+            name="peso"
+            min="0"
+            max="100"
+            step="1"
+        /></label>
+        <label class="w"
+          >Observacions<textarea name="obs" rows="2"></textarea>
+        </label>
+      </form>
+      <div class="dact">
+        <button class="danger" id="del" data-act="del">Esborra</button
+        ><button data-act="close">Cancel·la</button
+        ><button class="pri" data-act="save">Desa</button>
+      </div>
+    </dialog>
+    <dialog id="dlg2">
+      <h3>Importa el calendari de Moodle</h3>
+      <p class="note" id="pvSum"></p>
+      <div class="pv" id="pv"></div>
+      <div class="dact">
+        <button data-act="close2">Cancel·la</button
+        ><button class="pri" id="pvOk" data-act="pvok">Afegeix</button>
+      </div>
+    </dialog>
+    <script src="app.js?v=6"></script>
+  </body>
+</html>
